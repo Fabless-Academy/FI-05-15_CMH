@@ -6,5 +6,3 @@
 
 
 ### VScode에서 commit 익히기
-* 1차
-* https://www.naver.com/
